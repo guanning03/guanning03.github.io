@@ -2,6 +2,13 @@
 # "Project Page" links to `page`, falling back to `code`, then to `pdf`.
 main:
 
+  - title: "Reinforcement Learning Can Be Recovered From Its Own Rollouts"
+    authors: Jiayi Sheng*, Jingwen Gu*, <strong>Guanning Zeng</strong>, Zhaoyi Zhou, Stefano Viel, Qianqian Wang, Fahim Tajwar, Andrea Zanette
+    conference_short: Preprint
+    conference: arXiv preprint, 2026.
+    pdf: https://arxiv.org/abs/2611.33102
+    image: ./assets/img/papers/rlrecover.jpg
+
   - title: "Speculative Decoding Is Less Speculative Than You Think"
     authors: <strong>Guanning Zeng</strong>, Andrea Zanette
     conference_short: Preprint
